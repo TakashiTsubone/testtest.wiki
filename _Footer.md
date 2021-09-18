@@ -1,1 +1,1 @@
-### my cuntom footer
+Copyright (C) Takashi Tsubone
